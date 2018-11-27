@@ -15,6 +15,7 @@ Activate the `php_soap` extension so that you can run PHP scripts which used `So
 
 ```
 extension=php_soap.dll
+extension=php_openssl.dll
 ```
 
 # You don't need to run UWAMP
