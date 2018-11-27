@@ -2,8 +2,8 @@
 2. Unzip it to the `path\to\UwAmp\` folder so the `PATH_TO_PHP_EXE` is `path\to\UwAmp\bin\php\php-7.0.3`
 3. You will have to add this `PATH_TO_PHP_EXE` to the `Path` environment so that you can call `php` on command line from anywhere
 
-# Configure the `php.ini`:
-- create the `php.ini` from the existing `php_uwamp.ini`
+# Configure the `php.ini`
+- create the `php.ini` from the existing `php_uwamp.ini`:
 ```
 copy PATH_TO_PHP_EXE\php_uwamp.ini PATH_TO_PHP_EXE\php.ini
 ```
